@@ -5,10 +5,9 @@
   <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  <img src="https://img.shields.io/badge/Status-Em_Evolução-brightgreen?style=for-the-badge" alt="Status">
 </p>
 
-> Bem-vindo(a) ao meu repositório de estudos e práticas em **Java**! Este espaço foi criado para registrar a minha evolução diária na programação, aplicando conceitos fundamentais, lógica, estruturas de dados e Orientação a Objetos (POO) com foco em conquistar minha primeira oportunidade como Desenvolvedora Backend Júnior/Estágio. 🎯
+> Bem-vindo(a) ao meu repositório de estudos e práticas em **Java**! Este espaço foi criado para registrar a minha evolução diária na programação, aplicando conceitos fundamentais, lógica, estruturas de dados e Orientação a Objetos (POO) com foco em conquistar minha primeira oportunidade como Desenvolvedora Backend. 🎯
 
 ---
 
@@ -159,5 +158,5 @@ Se preferir, você também pode abrir uma **[Issue](../../issues)** relatando bu
 ---
 
 <p align="center">
-  Desenvolvido com 💜 por <a href="https://github.com/natalivitoriag">Nátali Vitória G.</a> • Rumo à carreira tech de 2027! 🚀
+  Desenvolvido por <a href="https://github.com/natalivitoriag">Nátali Vitória G.</a> • 
 </p>
